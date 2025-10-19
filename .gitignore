@@ -1,0 +1,36 @@
+# Ignore Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ignore Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore virtual environments
+venv/
+env/
+.venv/
+
+# Ignore VSCode settings
+.vscode/
+
+# Ignore macOS and Windows system files
+.DS_Store
+Thumbs.db
+
+# Ignore logs and temporary files
+*.log
+*.tmp
+*.swp
+
+# Ignore model and data artifacts
+*.pkl
+*.joblib
+*.h5
+*.sqlite3
+
+# Ignore dataset folder (optional, uncomment if you don’t want to push raw data)
+# data/
+
+# Ignore environment and dependency files backups
+*.bak
